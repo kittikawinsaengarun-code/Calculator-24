@@ -1,8 +1,7 @@
-
-
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
@@ -145,7 +144,7 @@
                 android:layout_margin="4dp" />
 
             <Button
-                android:id="@+id/btnSub"
+                android:id="@+id/btnminus"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -186,7 +185,7 @@
                 android:layout_margin="4dp" />
 
             <Button
-                android:id="@+id/btnAdd"
+                android:id="@+id/btnplus"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -203,11 +202,13 @@
             android:orientation="horizontal">
 
             <Button
-                android:id="@+id/btnAC2"
+                android:id="@+id/btnsign"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:text="AC"
+                android:text="+
+                -"
+                android:backgroundTint="#BEBEBE"
                 android:layout_margin="4dp" />
 
             <Button
